@@ -1,0 +1,23 @@
+{
+    "name": "mp3-analysis-server",
+    "version": "1.0.0",
+    "description": "MP3 analysis server using Express and TypeScript",
+    "scripts": {
+        "start": "npx tsx index.ts",
+        "dev": "npx tsx watch index.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/express": "^5.0.5",
+        "body-parser": "^2.2.1",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "express-fileupload": "^1.5.2",
+        "install": "^0.13.0"
+    },
+    "devDependencies": {
+        "@types/express-fileupload": "^1.5.1"
+    }
+}
